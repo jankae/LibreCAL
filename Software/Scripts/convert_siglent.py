@@ -10,11 +10,16 @@ $ python3 convert_siglent.py /Volumes/LIBRECAL_R /Volumes/LIBRECAL_RW
 (or your paths or drive letters, as appropriate)
 
 This will create a "siglent" directory in your LIBRECAL_RW volume.  Then,
-plug in your LibreCAL while holding down the FUNCTION button, which will
-activate Siglent eCal compatibility mode, and calibrate your VNA as if you
-were using a SEM5000A (or other Siglent eCal).
+plug your LibreCAL into the VNA *without* pressing any button: when the
+"siglent" directory is present, the LibreCAL starts in Siglent eCal
+compatibility mode (indicated by a blinking READY or WAIT LED), and you can
+calibrate your VNA as if you were using a SEM5000A (or other Siglent eCal).
 
-Tested on SVA1032X and SNA5000A.
+In this mode the LibreCAL does not show up as a mass storage device.  To get
+back to the default mode (and the LIBRECAL_R / LIBRECAL_RW drives), hold the
+FUNCTION button while applying power, or delete the "siglent" directory.
+
+Tested on SVA1032X, SSA3075X-R (firmware 3.2.2.6) and SNA5000A.
 """
 
 __author__ = "Joshua Wise"
